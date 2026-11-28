@@ -453,6 +453,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1068-product-sales-analysis-i](https://github.com/mohitvegad/leetcode-solutions/tree/master/1068-product-sales-analysis-i) |
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/mohitvegad/leetcode-solutions/tree/master/1141-user-activity-for-the-past-30-days-i) |
 | [1174-immediate-food-delivery-ii](https://github.com/mohitvegad/leetcode-solutions/tree/master/1174-immediate-food-delivery-ii) |
+| [1179-reformat-department-table](https://github.com/mohitvegad/leetcode-solutions/tree/master/1179-reformat-department-table) |
 | [1251-average-selling-price](https://github.com/mohitvegad/leetcode-solutions/tree/master/1251-average-selling-price) |
 | [1667-fix-names-in-a-table](https://github.com/mohitvegad/leetcode-solutions/tree/master/1667-fix-names-in-a-table) |
 | [3436-find-valid-emails](https://github.com/mohitvegad/leetcode-solutions/tree/master/3436-find-valid-emails) |
