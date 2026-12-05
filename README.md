@@ -456,6 +456,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1174-immediate-food-delivery-ii](https://github.com/mohitvegad/leetcode-solutions/tree/master/1174-immediate-food-delivery-ii) |
 | [1179-reformat-department-table](https://github.com/mohitvegad/leetcode-solutions/tree/master/1179-reformat-department-table) |
 | [1251-average-selling-price](https://github.com/mohitvegad/leetcode-solutions/tree/master/1251-average-selling-price) |
+| [1321-restaurant-growth](https://github.com/mohitvegad/leetcode-solutions/tree/master/1321-restaurant-growth) |
 | [1667-fix-names-in-a-table](https://github.com/mohitvegad/leetcode-solutions/tree/master/1667-fix-names-in-a-table) |
 | [3436-find-valid-emails](https://github.com/mohitvegad/leetcode-solutions/tree/master/3436-find-valid-emails) |
 ## Concurrency
