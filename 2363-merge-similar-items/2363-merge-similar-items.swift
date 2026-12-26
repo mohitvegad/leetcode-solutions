@@ -11,8 +11,12 @@ class Solution {
             weights[item[0], default: 0] += item[1]
         }
 
-        return weights.keys.sorted().map { value in
-            [value, weights[value]!]
+        var keys = weights.keys.sorted()
+        var ret = keys.map { value in 
+                [value, weights[value]!] }
+
+        return ret
+            
         }
     }
-}
+
