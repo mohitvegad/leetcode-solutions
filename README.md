@@ -198,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0792-number-of-matching-subsequences](https://github.com/mohitvegad/leetcode-solutions/tree/master/0792-number-of-matching-subsequences) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/mohitvegad/leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [0940-distinct-subsequences-ii](https://github.com/mohitvegad/leetcode-solutions/tree/master/0940-distinct-subsequences-ii) |
+| [1061-lexicographically-smallest-equivalent-string](https://github.com/mohitvegad/leetcode-solutions/tree/master/1061-lexicographically-smallest-equivalent-string) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/mohitvegad/leetcode-solutions/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [1268-search-suggestions-system](https://github.com/mohitvegad/leetcode-solutions/tree/master/1268-search-suggestions-system) |
 | [1286-iterator-for-combination](https://github.com/mohitvegad/leetcode-solutions/tree/master/1286-iterator-for-combination) |
@@ -750,6 +751,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/mohitvegad/leetcode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0721-accounts-merge](https://github.com/mohitvegad/leetcode-solutions/tree/master/0721-accounts-merge) |
+| [1061-lexicographically-smallest-equivalent-string](https://github.com/mohitvegad/leetcode-solutions/tree/master/1061-lexicographically-smallest-equivalent-string) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/mohitvegad/leetcode-solutions/tree/master/1319-number-of-operations-to-make-network-connected) |
 ## Merge Sort
 |  |
